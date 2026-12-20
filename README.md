@@ -1,16 +1,8 @@
-# Abdul Basit — Portfolio
+# Abdul Basit – Portfolio
 
-React 19 + Vite + Framer Motion.
+Single-file portfolio site (HTML, CSS, JavaScript). three.js and devicon load from CDNs.
 
-## Run locally
-    npm install
-    npm run dev
+Open `index.html` in a browser, or host it free with GitHub Pages
+(Settings, Pages, deploy from branch `main`, folder `/ (root)`).
 
-## Edit your content
-Everything (name, projects, RAG case study, demo knowledge base, timeline, email, links) is in `src/data.js`.
-Portrait images are in `src/assets/`.
-
-## Deploy (free)
-Push to GitHub, then import the repo on vercel.com or netlify.com. Build command: `npm run build`, output folder: `dist`.
-
-`npm run build:single` makes one self-contained `index.html` in `dist-single/`.
+Placeholders to replace before sharing: email, LinkedIn, GitHub and Upwork links, and the three sample projects.
